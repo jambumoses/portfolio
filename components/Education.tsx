@@ -7,9 +7,9 @@ interface Props {
 export default function Education({ information }: Props) {
   return (
     <section id="education" className="cv-section">
-      <h1 data-aos="fade-up" className="cv-heading">
+      <h2 data-aos="fade-up" className="cv-heading">
         education
-      </h1>
+      </h2>
       <div className="timeline">
         {information.education.map((edu) => (
           <article key={edu.course} data-aos="fade-up" className="timeline-item">

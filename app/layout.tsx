@@ -16,11 +16,62 @@ import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
 import ReduxProvider from "@/components/ReduxProvider";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import {
+  personJsonLd,
+  SHARE_IMAGE,
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+  SITE_URL,
+} from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Jambu Moses | Senior Software Engineer",
-  description:
-    "Jambu Moses: senior software engineer and full stack developer in Kampala, Uganda, with 6+ years building scalable enterprise software, REST APIs, mobile apps, DevOps pipelines and secure systems.",
+  metadataBase: new URL(`${SITE_URL}/`),
+  title: {
+    default: SITE_TITLE,
+    template: "%s | Jambu Moses",
+  },
+  description: SITE_DESCRIPTION,
+  applicationName: "Jambu Moses Portfolio",
+  authors: [{ name: "Jambu Moses", url: `${SITE_URL}/` }],
+  creator: "Jambu Moses",
+  keywords: [
+    "Jambu Moses",
+    "software engineer Uganda",
+    "senior software engineer Kampala",
+    "full stack developer Uganda",
+    "React developer Kampala",
+    "Next.js developer",
+    "React Native developer",
+    "Node.js developer",
+    "Laravel developer Uganda",
+    "DevOps engineer Uganda",
+    "cyber security Uganda",
+    "portfolio",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "profile",
+    url: "/",
+    siteName: "Jambu Moses",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    locale: "en_UG",
+    firstName: "Jambu",
+    lastName: "Moses",
+    images: [SHARE_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [SHARE_IMAGE.url],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
@@ -34,6 +85,12 @@ export default function RootLayout({
         className="relative font-roboto font-poppins antialiased"
         suppressHydrationWarning
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <ReduxProvider>
           <TooltipProvider>
             <Header />

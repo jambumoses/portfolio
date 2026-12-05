@@ -7,9 +7,9 @@ interface Props {
 export default function Skills({ information }: Props) {
   return (
     <section id="skills" className="cv-section cv-section-dark">
-      <h1 data-aos="fade-up" className="cv-heading">
+      <h2 data-aos="fade-up" className="cv-heading">
         technical skills
-      </h1>
+      </h2>
       <div className="skills-grid">
         {information.skills.map((group) => (
           <div key={group.group} data-aos="fade-up" className="skills-group">

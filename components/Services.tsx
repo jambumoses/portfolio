@@ -25,7 +25,7 @@ function Services({ information }: Props) {
   return (
     <>
       <section className="service-section">
-        <h1 data-aos="fade-up">services</h1>
+        <h2 data-aos="fade-up">services</h2>
         <div data-aos="fade-up" className="service-container">
           {information.services.map(function (items, i) {
             return (

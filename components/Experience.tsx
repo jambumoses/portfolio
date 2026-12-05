@@ -32,9 +32,9 @@ export default function Experience({ information }: Props) {
       </section>
 
       <section id="experience" className="cv-section">
-        <h1 data-aos="fade-up" className="cv-heading">
+        <h2 data-aos="fade-up" className="cv-heading">
           experience
-        </h1>
+        </h2>
         <div className="timeline">
           {information.experience.map((job) => (
             <article key={job.company} data-aos="fade-up" className="timeline-item">

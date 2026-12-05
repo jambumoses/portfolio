@@ -11,6 +11,7 @@ export default function Landing({ information }: Props) {
     <section className="dev-section">
       <div className="colmm">
         <h1 data-aos="fade-right">
+          <span className="dev-name">{information.myname}</span>
           senior <br />
           software <br />
           engineer <br />

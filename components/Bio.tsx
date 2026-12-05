@@ -8,10 +8,10 @@ interface Props {
 export default function Bio({ information }: Props) {
   return (
     <section id="about" className="develop-section">
-      <h1 data-aos="fade-up">
+      <h2 data-aos="fade-up">
         based in <br />
         {information.location.country}
-      </h1>
+      </h2>
 
       <div className="developer-container">
         <div data-aos="fade-up" className="note1">

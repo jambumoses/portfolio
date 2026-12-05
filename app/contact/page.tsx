@@ -20,6 +20,9 @@ export default function ContactPage() {
 
   return (
     <main>
+      <h1 className="sr-only">
+        Contact {information.myname}, {information.title}
+      </h1>
       <section className="work-banner">
         <div className="banner-about-inshort">
           <p data-aos="fade-up" className="banner-short-note">

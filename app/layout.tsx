@@ -11,11 +11,13 @@ import "./css/fonts.css";
 import "./css/work.css";
 import "./css/contact.css";
 import "./css/cv.css";
+import "./css/responsive/mobileContent.css";
 
 import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
 import ReduxProvider from "@/components/ReduxProvider";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { asset } from "@/lib/utils";
 import {
   personJsonLd,
   SHARE_IMAGE,
@@ -85,6 +87,8 @@ export default function RootLayout({
         className="relative font-roboto font-poppins antialiased"
         suppressHydrationWarning
       >
+        {/* .ico fallback for browsers without SVG favicon support (app/icon.svg is the main icon). */}
+        <link rel="icon" href={asset("/favicon.ico")} sizes="32x32" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

@@ -1,8 +1,7 @@
 @media (min-width: 980px) {
 
     .mobile-footer{
-        position: absolute;
-        visibility: hidden;
+        display: none;
     }
 
     footer{

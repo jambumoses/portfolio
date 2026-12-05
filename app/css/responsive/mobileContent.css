@@ -1,0 +1,432 @@
+/*
+ * Tablet & mobile layout for the page sections (work.css / contact.css are
+ * desktop-only and size text in vw, which becomes unreadable on phones).
+ */
+
+@media (max-width: 980px) {
+    /* ---------- hero ---------- */
+    .dev-section {
+        height: auto;
+        padding: 30px 6% 50px;
+        flex-direction: column;
+    }
+
+    .dev-section .colmm {
+        width: 100%;
+    }
+
+    .dev-section h1 {
+        font-size: 2.6rem;
+        line-height: 1.15;
+    }
+
+    .dev-section .dev-name {
+        font-size: 14px;
+    }
+
+    .dev-section .dev-tagline {
+        font-size: 13px;
+        padding-bottom: 20px;
+    }
+
+    .dev-section .arrow-dev-short,
+    .dev-num01 {
+        display: none;
+    }
+
+    .dev-thumbnail {
+        width: 100%;
+        height: 65vh;
+        min-height: 380px;
+        margin: 0;
+    }
+
+    /* ---------- bio ---------- */
+    .develop-section {
+        margin: 20px 0;
+    }
+
+    .develop-section h2 {
+        font-size: 3rem;
+        line-height: 1.05;
+        margin: 0 6%;
+    }
+
+    .developer-container {
+        flex-direction: column;
+        padding-top: 30px;
+    }
+
+    .developer-container .note1,
+    .developer-container .note2 {
+        width: auto;
+        margin: 0 6%;
+    }
+
+    .developer-container .note1 {
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+
+    .developer-count {
+        font-size: 4rem;
+        padding: 10px 0 20px;
+    }
+
+    .next-p {
+        padding-bottom: 12px;
+    }
+
+    .developer-thumbnail {
+        height: 420px;
+        min-width: 0;
+        max-width: none;
+        width: 100%;
+        background-size: cover;
+        background-position: center top;
+        margin-top: 20px;
+    }
+
+    /* ---------- what I do (black) ---------- */
+    .about-section {
+        padding: 50px 6%;
+    }
+
+    .about-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-column {
+        max-width: none;
+        padding-left: 0;
+    }
+
+    .about-column p,
+    .about-column p[style] {
+        padding: 12px 0 28px !important;
+        text-indent: 0;
+    }
+
+    .about-count {
+        font-size: 4.5rem;
+        text-shadow: 0 6px 0 lightgray;
+    }
+
+    .about-column .ui-ux-head,
+    .about-column .ui-ux-p {
+        padding-top: 0;
+    }
+
+    /* ---------- stats ---------- */
+    .expreince-section {
+        flex-direction: column;
+        padding: 30px 6%;
+    }
+
+    .expreince-section .expreince-learnmore {
+        padding: 0 0 15px;
+    }
+
+    .expreince-section > div:last-child {
+        width: 100%;
+    }
+
+    .expreince-item {
+        display: flex;
+        align-items: flex-end;
+    }
+
+    .expreince-gap {
+        flex: 1;
+        width: auto;
+        min-width: 30px;
+    }
+
+    .expreince-years {
+        float: none;
+        font-weight: 700;
+    }
+
+    /* ---------- services ---------- */
+    .service-section {
+        margin: 20px 0;
+    }
+
+    .service-section h2 {
+        font-size: 3rem;
+        padding: 20px 6% 30px;
+        margin-left: 0;
+    }
+
+    .service {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        margin: 0 6%;
+    }
+
+    .service .service-count {
+        flex: 0 0 15%;
+        width: auto;
+        padding-left: 0;
+    }
+
+    .service .service-content {
+        flex: 1;
+    }
+
+    .service .service-content .service-context {
+        padding-right: 10px;
+    }
+
+    .service .open-service {
+        float: none;
+        margin-right: 0;
+        padding: 0 4px 0 12px;
+        font-size: 20px;
+        line-height: 1;
+    }
+
+    .service-details {
+        display: none;
+    }
+
+    .service-details-show {
+        flex-basis: 100%;
+        margin-left: 15%;
+    }
+
+    /* ---------- I can help you with ---------- */
+    .help-section {
+        padding: 30px 0;
+        margin-bottom: 20px;
+        font-size: 15px;
+    }
+
+    .help-you-with {
+        margin: 0 6% 20px;
+        font-size: 1.6rem;
+    }
+
+    .help-note-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .help-note {
+        width: auto;
+        margin: 0 6%;
+    }
+
+    /* ---------- workspace ---------- */
+    .workspace-section {
+        flex-direction: column;
+        padding: 50px 6%;
+        margin-bottom: 20px;
+    }
+
+    .workspace-details {
+        width: auto;
+    }
+
+    .workspace-head {
+        padding-bottom: 20px;
+    }
+
+    .workspace-head p,
+    .workspace-pointed-in-details p {
+        font-size: 15px;
+        word-spacing: normal;
+        text-indent: 0;
+    }
+
+    .workspace-image {
+        width: 100%;
+        height: 420px;
+        margin: 30px 0 0;
+    }
+
+    .workspace-image .workspace-thumbnail {
+        background-size: cover;
+    }
+
+    /* ---------- personal interests ---------- */
+    .passion-section {
+        padding: 30px 6%;
+        margin-bottom: 20px;
+    }
+
+    .passion-head {
+        font-size: 13px;
+    }
+
+    .passion-headers {
+        gap: 4px 22px;
+        padding-bottom: 25px;
+    }
+
+    .passion-headers .a-visual-passion {
+        font-size: 2rem;
+        margin: 0;
+    }
+
+    .visual-passion-section {
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+
+    .passion-details-section {
+        width: 100%;
+    }
+
+    .passion-details-section p {
+        font-size: 15px;
+    }
+
+    .passion-thumbnail {
+        width: 100%;
+        height: 300px;
+    }
+
+    /* ---------- get in touch ---------- */
+    .getin-touch-section h2 {
+        font-size: 1.4rem;
+        letter-spacing: 8px;
+        margin-left: 6%;
+    }
+
+    .getin-touch-section h2 span {
+        margin-left: 10px;
+    }
+
+    .getin-touch-section ul {
+        margin: 0;
+        padding: 30px 6% 0;
+    }
+
+    .getin-touch-section ul li {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        overflow-wrap: anywhere;
+    }
+
+    /* ---------- contact page ---------- */
+    .work-banner {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 6% 0;
+        margin-top: 0;
+        gap: 30px;
+    }
+
+    .banner-about-inshort {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .banner-about-inshort .banner-short-note {
+        font-size: 1.3rem;
+        line-height: 1.5;
+        width: auto;
+        min-height: 4.5em;
+    }
+
+    .work-banner .arrow-dev-short {
+        position: relative;
+        bottom: auto;
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    .work-banner .arrow-dev-short .arrow {
+        position: relative;
+    }
+
+    .arrow-dev-short .arrow-info {
+        font-size: 13px;
+        margin-left: 15px;
+        word-spacing: normal;
+    }
+
+    .dev-profile {
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile-thumbnail {
+        width: 100%;
+        height: 60vh;
+        min-height: 360px;
+    }
+
+    .work-info-section {
+        padding: 20px 6%;
+        margin-bottom: 20px;
+    }
+
+    .work-info-head {
+        padding: 20px 0;
+    }
+
+    .work-info-head p {
+        font-size: 1rem;
+    }
+
+    .work-info-2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .work-info-2-left,
+    .work-info-2-right {
+        width: 100%;
+    }
+
+    .work-info-2-left p {
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
+
+    .work-info-2-right p,
+    .contact-list {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .work-info-2-more-btn {
+        font-size: 15px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .dev-section h1 {
+        font-size: 2.1rem;
+    }
+
+    .develop-section h2,
+    .service-section h2 {
+        font-size: 2.4rem;
+    }
+
+    .dev-thumbnail {
+        height: 55vh;
+    }
+
+    .developer-thumbnail,
+    .workspace-image {
+        height: 360px;
+    }
+
+    .getin-touch-section h2 {
+        font-size: 1.2rem;
+        letter-spacing: 5px;
+    }
+
+    .getin-touch-section ul li {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+}

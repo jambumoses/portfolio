@@ -213,3 +213,28 @@
         font-size: 13px;
     }
 }
+
+/* Slide-in (AOS) animations start off-screen; don't let them widen the page. */
+main,
+.getin-touch-section {
+    overflow-x: clip;
+}
+
+/* Desktop text is sized in vw; keep it readable on small laptops (~1024px). */
+@media (min-width: 981px) {
+    .dev-name { font-size: max(1.1vw, 13px); }
+    .dev-tagline { font-size: max(1vw, 12px); }
+    .passion-head { font-size: max(1.1vw, 13px); }
+    .workspace-head p { font-size: max(1.3vw, 14px); }
+    .workspace-pointed-in-details p { font-size: max(1.2vw, 13px); }
+    .passion-details-section p { font-size: max(1.2vw, 14px); }
+    .getin-touch-section h2 { font-size: max(2vw, 20px); }
+    .getin-touch-section ul li { font-size: max(2vw, 18px); }
+    .banner-about-inshort .banner-short-note { font-size: max(2vw, 18px); }
+    .arrow-dev-short .arrow-info { font-size: max(1vw, 12px); }
+    .work-info-head p { font-size: max(1.5vw, 15px); }
+    .work-info-2-left p,
+    .work-info-2-right p,
+    .contact-list,
+    .work-info-2-more-btn { font-size: max(1.2vw, 14px); }
+}

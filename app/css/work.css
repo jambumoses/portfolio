@@ -383,23 +383,34 @@
 }
 
 .passion-headers{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
     padding-bottom: 40px;
 }
 
-.passion-headers h3{
+.passion-headers .a-visual-passion{
     text-transform: uppercase;
     font-size: 5vw;
     font-weight: 700;
-    display: inline-block;
+    line-height: 1.1;
     margin: 0px 4vw;
+    padding: 0;
+    background: none;
+    border: none;
     cursor: pointer;
-}
-
-.passion-headers .a-visual-passion{
     color: rgb(185, 185, 185);
+    transition: color 0.3s ease;
 }
 
-.passion-headers .active-visual-passion{
+.passion-headers .a-visual-passion:hover,
+.passion-headers .a-visual-passion:focus-visible{
+    color: rgb(120, 120, 120);
+    outline: none;
+}
+
+.passion-headers .active-visual-passion,
+.passion-headers .active-visual-passion:hover{
     color: black;
 }
 
@@ -418,10 +429,36 @@
     width: 40%;
 }
 
-.passion-details-section h5{
-    padding-bottom: 10px;
+.passion-details-section h3{
+    padding-bottom: 12px;
     text-transform: uppercase;
     font-weight: 800;
+}
+
+.passion-icon{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+}
+
+.passion-icon svg{
+    width: 24px;
+    height: 24px;
+}
+
+.passion-fade{
+    animation: passion-fade 0.45s ease;
+}
+
+@keyframes passion-fade{
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
 }
 
 .passion-details-section p{
@@ -430,13 +467,22 @@
 }
 
 .passion-link{
-    text-transform: capitalize;
-    color: rgb(0, 141, 197);
-    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
 }
 
 .passion-link:hover{
-    text-decoration: none;
+    color: rgb(90, 90, 90);
+}
+
+.passion-link-icon{
+    width: 1em;
+    height: 1em;
 }
 
 .passion-details-section p::first-letter{

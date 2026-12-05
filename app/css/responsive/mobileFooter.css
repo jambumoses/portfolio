@@ -1,8 +1,7 @@
 @media (max-width: 980px) {
 
     .mobile-footer{
-        position: absolute;
-        visibility: hidden;
+        display: none;
     }
     
     footer{
@@ -51,8 +50,11 @@
 
 @media (max-width: 800px) {
     footer{
-        position: absolute;
-        visibility: hidden;
+        display: none;
+    }
+
+    .mobile-footer{
+        display: block;
     }
 
     .mobile-footer{

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t">
+  <title id="t">Sketchbook with a pencil portrait drawing</title>
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d4cc"/>
+      <stop offset="1" stop-color="#c4bdb2"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9f4"/>
+      <stop offset="1" stop-color="#efebe2"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c46b"/>
+      <stop offset="1" stop-color="#d99a32"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="8" dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#2b2b2b" stroke-width="1.1" opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#2b2b2b" stroke-width="0.9" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- desk -->
+  <rect width="900" height="600" fill="url(#desk)"/>
+
+  <!-- sketchbook -->
+  <g transform="rotate(-6 450 300)" filter="url(#shadow)">
+    <rect x="200" y="70" width="500" height="470" rx="6" fill="#1c1c1c"/>
+    <rect x="212" y="80" width="476" height="450" rx="3" fill="url(#paper)"/>
+    <!-- spiral binding -->
+    <g fill="none" stroke="#8a8a8a" stroke-width="5" stroke-linecap="round">
+      <path d="M240 66 v28"/><path d="M280 66 v28"/><path d="M320 66 v28"/><path d="M360 66 v28"/>
+      <path d="M400 66 v28"/><path d="M440 66 v28"/><path d="M480 66 v28"/><path d="M520 66 v28"/>
+      <path d="M560 66 v28"/><path d="M600 66 v28"/><path d="M640 66 v28"/><path d="M660 66 v28"/>
+    </g>
+
+    <!-- construction lines -->
+    <g stroke="#9b968d" stroke-width="1" fill="none" opacity="0.7">
+      <ellipse cx="450" cy="270" rx="92" ry="118"/>
+      <line x1="450" y1="140" x2="450" y2="410"/>
+      <line x1="352" y1="262" x2="548" y2="262"/>
+      <line x1="372" y1="318" x2="528" y2="318"/>
+      <line x1="385" y1="352" x2="515" y2="352"/>
+    </g>
+
+    <!-- portrait: confident pencil line work -->
+    <g fill="none" stroke="#222" stroke-linecap="round" stroke-linejoin="round">
+      <!-- head & jaw -->
+      <path d="M372 236 C366 180 404 146 452 146 C506 146 538 184 534 238 C532 284 524 330 500 364 C484 386 466 398 450 398 C432 398 414 386 400 366 C380 336 374 290 372 236 Z" stroke-width="2.6"/>
+      <!-- hair -->
+      <path d="M368 226 C362 170 400 132 452 130 C510 130 546 170 540 230 C532 196 512 172 482 164 C460 172 420 168 396 178 C380 190 372 206 368 226 Z" fill="url(#hatch)" stroke-width="2.2"/>
+      <!-- ears -->
+      <path d="M373 252 C356 246 352 278 362 296 C368 306 378 306 381 300" stroke-width="2.2"/>
+      <path d="M531 252 C548 246 552 278 542 296 C536 306 526 306 523 300" stroke-width="2.2"/>
+      <!-- brows -->
+      <path d="M396 246 C410 236 428 236 440 244" stroke-width="3.4"/>
+      <path d="M462 244 C474 236 492 236 506 246" stroke-width="3.4"/>
+      <!-- eyes -->
+      <path d="M402 264 C412 256 428 256 436 265 C426 271 412 271 402 264 Z" stroke-width="2"/>
+      <path d="M466 265 C474 256 490 256 500 264 C490 271 476 271 466 265 Z" stroke-width="2"/>
+      <circle cx="419" cy="264" r="4.5" fill="#222"/>
+      <circle cx="483" cy="264" r="4.5" fill="#222"/>
+      <!-- nose -->
+      <path d="M448 270 C446 292 438 306 434 314 C442 322 458 322 466 314" stroke-width="2.2"/>
+      <!-- mouth -->
+      <path d="M418 344 C432 338 444 340 450 342 C456 340 470 338 484 344" stroke-width="2.4"/>
+      <path d="M426 350 C440 360 462 360 476 350" stroke-width="1.6"/>
+      <!-- beard shading -->
+      <path d="M392 330 C400 370 426 396 450 398 C474 396 500 370 508 330 C496 360 478 372 450 374 C422 372 404 360 392 330 Z" fill="url(#hatch)" stroke="none"/>
+      <!-- cheek & jaw shadows -->
+      <path d="M500 280 C512 300 512 330 500 352 L520 330 C528 304 526 288 520 270 Z" fill="url(#hatch2)" stroke="none"/>
+      <!-- neck & collar -->
+      <path d="M418 392 C420 414 416 430 404 444" stroke-width="2.2"/>
+      <path d="M482 392 C480 414 484 430 496 444" stroke-width="2.2"/>
+      <path d="M300 520 C330 470 372 452 404 444 C420 462 480 462 496 444 C528 452 570 470 600 520" stroke-width="2.4"/>
+      <path d="M404 444 L430 500 L450 470 L470 500 L496 444" stroke-width="2"/>
+      <path d="M318 520 C340 486 370 470 396 462 L404 520 Z" fill="url(#hatch2)" stroke="none"/>
+      <path d="M582 520 C560 486 530 470 504 462 L496 520 Z" fill="url(#hatch2)" stroke="none"/>
+    </g>
+
+    <!-- signature -->
+    <path d="M590 500 c6 -14 14 -14 12 0 c-2 10 8 10 14 -4 c4 10 10 10 16 0 c4 8 10 8 18 -2" fill="none" stroke="#555" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- pencil -->
+  <g transform="translate(560 470) rotate(-32)" filter="url(#shadow)">
+    <rect x="0" y="-11" width="250" height="22" fill="url(#wood)"/>
+    <rect x="0" y="-11" width="250" height="7" fill="#f7d58c" opacity="0.7"/>
+    <rect x="250" y="-12" width="26" height="24" fill="#b9b9b9"/>
+    <line x1="257" y1="-12" x2="257" y2="12" stroke="#8d8d8d" stroke-width="2"/>
+    <line x1="266" y1="-12" x2="266" y2="12" stroke="#8d8d8d" stroke-width="2"/>
+    <rect x="276" y="-11" width="24" height="22" rx="5" fill="#d8746c"/>
+    <path d="M0 -11 L-40 0 L0 11 Z" fill="#efd1a6"/>
+    <path d="M-28 -3.5 L-40 0 L-28 3.5 Z" fill="#2a2a2a"/>
+  </g>
+
+  <!-- eraser crumbs -->
+  <g fill="#b5aea3">
+    <circle cx="160" cy="470" r="3"/><circle cx="174" cy="482" r="2"/><circle cx="150" cy="490" r="2.5"/>
+    <circle cx="760" cy="150" r="2.5"/><circle cx="772" cy="164" r="2"/>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 import { ReduxStateType } from "@/app/redux";
+import { asset } from "@/lib/utils";
 import { ArrowDown } from "lucide-react";
 
 interface Props {
@@ -10,21 +11,27 @@ export default function Landing({ information }: Props) {
     <section className="dev-section">
       <div className="colmm">
         <h1 data-aos="fade-right">
-          passionate <br />
-          creative <br />
-          developer <br />
+          senior <br />
+          software <br />
+          engineer <br />
         </h1>
+        <p data-aos="fade-right" className="dev-tagline">
+          {information.tagline}
+        </p>
         <div className="arrow-dev-short">
-          <span className="arrow arrow-dev-short-work">
+          <a href="#experience" className="arrow arrow-dev-short-work" aria-label="Scroll to experience">
             <ArrowDown />
-          </span>
+          </a>
         </div>
         <div
           data-aos="fade-right"
           className="dev-thumbnail"
-          // style={{
-          //   backgroundImage: `url(${require(`${information.imgs.myImages[1]}`)})`,
-          // }}
+          role="img"
+          aria-label={`Photo of ${information.myname}`}
+          style={{
+            backgroundImage: `url(${asset(information.imgs.myImages[1])})`,
+            backgroundPosition: "center 40%",
+          }}
         ></div>
       </div>
 

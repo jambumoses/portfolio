@@ -1,39 +1,43 @@
-import React from "react";
+import { ReduxStateType } from "@/app/redux";
+import { asset } from "@/lib/utils";
 
-export default function Bio() {
+interface Props {
+  information: ReduxStateType["constants"]["data"];
+}
+
+export default function Bio({ information }: Props) {
   return (
-    <section className="develop-section">
+    <section id="about" className="develop-section">
       <h1 data-aos="fade-up">
         based in <br />
-        uganda
+        {information.location.country}
       </h1>
 
       <div className="developer-container">
         <div data-aos="fade-up" className="note1">
-          a journey of curiosity <br />
-          and explorations
+          secure, scalable <br />
+          and high-performance software
           <br />
           <div className="developer-count">02/</div>
         </div>
 
         <div className="note2">
           <p data-aos="fade-left" className="next-p">
-            i'm a creative developer with years of experience in building
-            products and appealing web experiences. i've collaborated with
-            individuals and teams to build experiences large enterprises{" "}
-            {/* including Wise, Google, Interswitch and Intelia */}.
+            {information.about_myself.paragraph1}
           </p>
           <p data-aos="fade-left" className="next-p">
-            each project is an opportunity to learn new concepts across multiple
-            domains including arts, maths and physics.
+            {information.about_myself.paragraph2}
+          </p>
+          <p data-aos="fade-left" className="next-p">
+            {information.about_myself.paragraph3}
           </p>
 
           <div
             data-aos="fade-up"
             className="developer-thumbnail"
-            // style={{
-            //   backgroundImage: `url(${require(`${information.imgs.myImages[0]}`)})`,
-            // }}
+            role="img"
+            aria-label={`Portrait of ${information.myname}`}
+            style={{ backgroundImage: `url(${asset(information.imgs.myImages[0])})` }}
           ></div>
         </div>
       </div>

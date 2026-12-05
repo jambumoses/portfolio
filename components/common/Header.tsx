@@ -13,6 +13,7 @@ function Header() {
   const pathname = usePathname();
   const currentPage =
     pathname === "/" ? "home" : pathname.split("/").filter(Boolean).pop();
+  const isContact = currentPage === "contact";
 
   useEffect(() => {
     Aos.init({ duration: 1000 });
@@ -40,8 +41,6 @@ function Header() {
     (state: ReduxStateType) => state.constants.data,
   );
 
-  console.log(information);
-
   function doneWithClick() {
     setMenuId("hide-mobile-nav");
     setCurrentMenuSate("menu-close");
@@ -55,7 +54,7 @@ function Header() {
             <span style={{ fontSize: 15 }}>©</span>_Code by {information.myname}
           </div>
           <div className="current-work">
-            currently frontend
+            currently
             <br />
             {information.current_job}
           </div>
@@ -71,8 +70,8 @@ function Header() {
               <span>
                 <Link
                   style={{
-                    color: currentPage === "" ? "gray" : "",
-                    textDecoration: currentPage === "" ? "underline" : "",
+                    color: currentPage === "home" ? "gray" : "",
+                    textDecoration: currentPage === "home" ? "underline" : "",
                   }}
                   className="nav-item"
                   href={information.pages.home.link}
@@ -83,9 +82,8 @@ function Header() {
               <span>
                 <Link
                   style={{
-                    color: currentPage === "Contact" ? "gray" : "",
-                    textDecoration:
-                      currentPage === "Contact" ? "underline" : "",
+                    color: isContact ? "gray" : "",
+                    textDecoration: isContact ? "underline" : "",
                   }}
                   className="nav-item"
                   href={information.pages.contact.link}

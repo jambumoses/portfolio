@@ -1,23 +1,28 @@
-import React from "react";
+import { ReduxStateType } from "@/app/redux";
+import { asset } from "@/lib/utils";
 
-export default function Workspace() {
+interface Props {
+  information: ReduxStateType["constants"]["data"];
+}
+
+export default function Workspace({ information }: Props) {
   return (
     <section className="workspace-section">
       <div className="workspace-details">
         <div className="workspace-head">
           <h3 data-aos="fade-up">my -workspace</h3>
           <p data-aos="fade-up">
-            my workplace is a very special place for me. I can focus and create
-            only when everything is set perfectly. i want to introduce you to my
-            essentials.
+            my workplace is a very special place for me. i focus best when
+            everything is set up right: vs code, a terminal into my linux
+            servers, docker running locally and figma open for design.
           </p>
         </div>
 
         <div className="workspace-pointed-in-details">
           <p data-aos="fade-up">
-            headphones. i love working with music. i use sony headphones with
-            noise cancellation to a better concentration. here's my spotify
-            playlist (click on the over the headphones)
+            a big monitor for code, a laptop on the side for docs and music. i
+            love working with music: it keeps me in focus through long
+            debugging and deployment sessions.
           </p>
         </div>
       </div>
@@ -26,9 +31,11 @@ export default function Workspace() {
         <div
           data-aos="fade-up"
           className="workspace-thumbnail"
-          // style={{
-          //   backgroundImage: `url(${require(`${information.imgs.workSpace[0]}`)})`,
-          // }}
+          role="img"
+          aria-label="My desk: a monitor full of code and a laptop playing music"
+          style={{
+            backgroundImage: `url(${asset(information.imgs.workSpace[0])})`,
+          }}
         ></div>
       </div>
     </section>

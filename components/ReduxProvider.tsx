@@ -1,29 +1,15 @@
 "use client";
 
-import React, { useRef } from "react";
+import React from "react";
 import { Provider } from "react-redux";
-import { PersistGate } from "redux-persist/integration/react";
-import { persistStore, Persistor } from "redux-persist";
 import reduxStore from "@/app/redux";
 
-export let persister = persistStore(reduxStore);
-
+// No PersistGate: the store holds only static site content (not persisted),
+// and a gate would render nothing during static export, leaving empty HTML.
 export default function ReduxProvider({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const persisterRef = useRef<Persistor | null>(null);
-
-  if (!persisterRef.current) {
-    persisterRef.current = persister ?? persistStore(reduxStore);
-  }
-
-  return (
-    <Provider store={reduxStore}>
-      <PersistGate loading={null} persistor={persisterRef.current}>
-        {children}
-      </PersistGate>
-    </Provider>
-  );
+  return <Provider store={reduxStore}>{children}</Provider>;
 }

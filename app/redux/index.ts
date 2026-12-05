@@ -15,6 +15,9 @@ const persistConfig = {
   key: "root",
   version: 1,
   storage,
+  // Site content lives in app/data/information.ts; never restore a stale copy
+  // from localStorage, or returning visitors would see old content.
+  blacklist: ["constants"],
 };
 
 const reducer = combineReducers({

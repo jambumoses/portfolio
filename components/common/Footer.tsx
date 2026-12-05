@@ -8,6 +8,16 @@ function Footer() {
     (state: ReduxStateType) => state.constants.data,
   );
 
+  const socials = Object.values(information.account_links);
+  const year = new Date().getFullYear();
+
+  const socialLinks = socials.map((social, i) => (
+    <a key={social.name} href={social.link} target="_blank" rel="noreferrer">
+      {social.name}
+      {i < socials.length - 1 ? "," : ""}
+    </a>
+  ));
+
   return (
     <>
       <section className="getin-touch-section">
@@ -16,11 +26,13 @@ function Footer() {
         </h2>
         <ul>
           <li>
-            <a href={"mailto:" + information.email} target="_blank">
-              {information.email}
-            </a>
+            <a href={"mailto:" + information.email}>{information.email}</a>
           </li>
-          <li>{information.contact}</li>
+          {information.contacts.map((phone) => (
+            <li key={phone}>
+              <a href={"tel:" + phone.replace(/\s/g, "")}>{phone}</a>
+            </li>
+          ))}
         </ul>
       </section>
 
@@ -28,54 +40,31 @@ function Footer() {
         <div className="footer-developer">
           {information.myname}
           <br />
-          <span>creative developer | © 2022 edition</span>
+          <span>
+            {information.title.toLowerCase()} | © {year}
+          </span>
         </div>
 
-        <div className="footer-socials">
-          <a href={information.account_links.twitter.link}>
-            {information.account_links.twitter.name},
-          </a>
-          <a href={information.account_links.instagram.link}>
-            {information.account_links.instagram.name},
-          </a>
-          <a href={information.account_links.github.link}>
-            {information.account_links.github.name},
-          </a>
-          <a href={information.account_links.linkIn.link}>
-            {information.account_links.linkIn.name}
-          </a>
-        </div>
+        <div className="footer-socials">{socialLinks}</div>
 
         <div className="footer-ux-ui">
-          develop with {information.myname}
+          {information.location.area}, {information.location.city}
           <br />
-          <span>design UI/UX interfaces</span>
+          <span>{information.location.country}</span>
         </div>
       </footer>
 
       <section className="mobile-footer">
-        <div className="mobile-footer-socials">
-          <a href={information.account_links.twitter.link}>
-            {information.account_links.twitter.name},
-          </a>
-          <a href={information.account_links.instagram.link}>
-            {information.account_links.instagram.name},
-          </a>
-          <a href={information.account_links.github.link}>
-            {information.account_links.github.name},
-          </a>
-          <a href={information.account_links.linkIn.link}>
-            {information.account_links.linkIn.name}
-          </a>
-        </div>
+        <div className="mobile-footer-socials">{socialLinks}</div>
 
         <div className="mobile-footr-devloper">
           <div>{information.myname}</div>
           <div>
-            <span>creative developer | © 2022 edition</span>
+            <span>
+              {information.title.toLowerCase()} | © {year}
+            </span>
             <div>
-              develop with {information.myname}{" "}
-              <span>design UI/UX interfaces</span>
+              {information.location.city}, <span>{information.location.country}</span>
             </div>
           </div>
         </div>

@@ -7,8 +7,9 @@ import { useEffect } from "react";
 import { useSelector } from "react-redux";
 import { Typewriter } from "react-simple-typewriter";
 import { ReduxStateType } from "../redux";
+import { asset } from "@/lib/utils";
 
-export default function page() {
+export default function ContactPage() {
   const information = useSelector(
     (state: ReduxStateType) => state.constants.data,
   );
@@ -39,9 +40,9 @@ export default function page() {
               <ArrowDown />
             </span>
             <span className="arrow-info">
-              i support designers <br />
-              and agencies with <br />
-              creative development <br />
+              available for full-time <br />
+              roles, contracts and <br />
+              freelance projects <br />
             </span>
           </div>
         </div>
@@ -49,9 +50,12 @@ export default function page() {
         <div className="dev-profile">
           <div
             data-aos="fade-up"
-            // style={{
-            //   backgroundImage: `url(${require(`${information.imgs.contactPage[0]}`)})`,
-            // }}
+            role="img"
+            aria-label={`Photo of ${information.myname}`}
+            style={{
+              backgroundImage: `url(${asset(information.imgs.contactPage[0])})`,
+              backgroundPosition: "72% center",
+            }}
             className="profile-thumbnail"
           ></div>
           {/*                     <p data-aos="fade-up">
@@ -66,9 +70,7 @@ export default function page() {
       <section className="work-info-section">
         <div className="work-info-head">
           <p data-aos="fade-up">
-            passionate about web technologies, i love working at the
-            intersection of creativity and user friendly interfaces. i create
-            memorable web experience.
+            {information.about_myself.paragraph3}
           </p>
           <p data-aos="fade-up">
             {/* when i'm not building or exploring new web experience, i'm probably playing games or watching football. */}
@@ -76,21 +78,48 @@ export default function page() {
         </div>
         <div className="work-info-2">
           <div data-aos="fade-up" className="work-info-2-left">
-            <p>a blend of UI and product engineering.</p>
+            <p>let&apos;s build something secure and scalable.</p>
           </div>
           <div className="work-info-2-right">
             <p data-aos="fade-up">
-              with a background in design, i work closely with design focused
-              teams to build websites and microsites for companies and
-              individuals. ihave years of experience working and collaborating
-              on product teams and leading engineering efforts.
+              {information.about_myself.paragraph1}
             </p>
-            <p data-aos="fade-up">
-              with my experience in UI and product engineering, i solve problems
-              and build appealing usable web experience.
-            </p>
+            <ul data-aos="fade-up" className="contact-list">
+              <li>
+                email:{" "}
+                <a href={"mailto:" + information.email}>{information.email}</a>
+              </li>
+              <li>
+                phone:{" "}
+                {information.contacts.map((phone, i) => (
+                  <span key={phone}>
+                    {i > 0 && " | "}
+                    <a href={"tel:" + phone.replace(/\s/g, "")}>{phone}</a>
+                  </span>
+                ))}
+              </li>
+              <li>
+                location: {information.location.area},{" "}
+                {information.location.city}, {information.location.country}
+              </li>
+              <li>
+                linkedin:{" "}
+                <a href={information.account_links.linkIn.link} target="_blank" rel="noreferrer">
+                  linkedin.com/in/jambumoses
+                </a>
+              </li>
+              <li>
+                github:{" "}
+                <a href={information.account_links.github.link} target="_blank" rel="noreferrer">
+                  github.com/jambumoses
+                </a>
+              </li>
+            </ul>
 
             <div data-aos="fade-left" className="work-info-2-more-btn">
+              <a href={"mailto:" + information.email} className="more-link">
+                send me an email
+              </a>
               <Link href="/" className="more-link">
                 more about me and services
               </Link>

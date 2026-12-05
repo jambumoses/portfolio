@@ -1,0 +1,201 @@
+/* Sections built from the CV: experience timeline, skills, education */
+
+.dev-tagline {
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 1vw;
+    letter-spacing: 2px;
+    color: rgb(90, 90, 90);
+    padding: 10px 0 0;
+}
+
+.arrow-dev-short-work {
+    color: inherit;
+}
+
+.cv-section {
+    padding: 80px 13%;
+}
+
+.cv-section-dark {
+    background-color: black;
+    color: white;
+}
+
+.cv-heading {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 5rem;
+    line-height: 1;
+    padding-bottom: 60px;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 30px 0;
+    border-top: 1.9px solid black;
+}
+
+.timeline-meta {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 25%;
+    gap: 4px;
+}
+
+.timeline-period {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.timeline-location {
+    color: rgb(110, 110, 110);
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.timeline-body {
+    flex: 1;
+}
+
+.timeline-body h3 {
+    font-weight: 700;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+}
+
+.timeline-body h4 {
+    color: rgb(110, 110, 110);
+    font-weight: 600;
+    padding-bottom: 14px;
+}
+
+.timeline-body ul,
+.extras-grid ul {
+    list-style: none;
+    padding: 0;
+}
+
+.timeline-body li,
+.extras-grid li {
+    position: relative;
+    padding: 4px 0 4px 22px;
+}
+
+.timeline-body li::before,
+.extras-grid li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: rgb(140, 140, 140);
+}
+
+.chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 16px;
+}
+
+.chip {
+    border: 1px solid rgb(30, 30, 30);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.chip-dark {
+    border-color: rgb(120, 120, 120);
+    color: lightgray;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px 60px;
+}
+
+.skills-group h3 {
+    text-transform: uppercase;
+    font-weight: 700;
+    color: grey;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgb(70, 70, 70);
+}
+
+.extras-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 60px;
+    padding-top: 60px;
+    border-top: 1.9px solid black;
+}
+
+.extras-grid h3 {
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-bottom: 10px;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 20px 0 0;
+}
+
+.contact-list li {
+    padding: 4px 0;
+}
+
+.contact-list a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.work-info-2-more-btn {
+    display: flex !important;
+    gap: 30px;
+    border-bottom: none !important;
+}
+
+.work-info-2-more-btn .more-link {
+    border-bottom: 1px solid black;
+}
+
+@media (max-width: 768px) {
+    .dev-tagline {
+        font-size: 12px;
+    }
+
+    .cv-section {
+        padding: 50px 6%;
+    }
+
+    .cv-heading {
+        font-size: 2.6rem;
+        padding-bottom: 30px;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .timeline-body h3 {
+        font-size: 1.2rem;
+    }
+
+    .skills-grid,
+    .extras-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .work-info-2-more-btn {
+        flex-direction: column;
+        gap: 12px;
+        font-size: 14px !important;
+    }
+}

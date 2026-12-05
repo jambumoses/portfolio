@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Aos from "aos";
 import "aos/dist/aos.css";
 import { ReduxStateType } from "@/app/redux";
+import { asset } from "@/lib/utils";
 
 interface Props {
   information: ReduxStateType["constants"]["data"];
@@ -22,7 +23,7 @@ function Passion({ want, information }: Props) {
 
             <div
               style={{
-                // background: `url(${require(`${information.passion[0].icon}`)})`,
+                background: `url(${asset(information.passion[0].icon)})`,
                 backgroundSize: "contain",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
@@ -46,10 +47,9 @@ function Passion({ want, information }: Props) {
           <div
             data-aos="fade-up"
             className="passion-thumbnail"
-            // style={{
-            //   backgroundImage: `url(${require(`${information.passion[0].img}`)})`,
-            //   backgroundSize: "contain",
-            // }}
+            style={{
+              backgroundImage: `url(${asset(information.passion[0].img)})`,
+            }}
           ></div>
         </>
       );
@@ -63,7 +63,7 @@ function Passion({ want, information }: Props) {
 
             <div
               style={{
-                // background: `url(${require(`${information.passion[1].icon}`)})`,
+                background: `url(${asset(information.passion[1].icon)})`,
                 backgroundSize: "contain",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
@@ -87,10 +87,9 @@ function Passion({ want, information }: Props) {
           <div
             data-aos="fade-up"
             className="passion-thumbnail"
-            // style={{
-            //   backgroundImage: `url(${require(`${information.passion[1].img}`)})`,
-            //   backgroundSize: "contain",
-            // }}
+            style={{
+              backgroundImage: `url(${asset(information.passion[1].img)})`,
+            }}
           ></div>
         </>
       );
@@ -104,7 +103,7 @@ function Passion({ want, information }: Props) {
 
             <div
               style={{
-                // background: `url(${require(`${information.passion[2].icon}`)})`,
+                background: `url(${asset(information.passion[2].icon)})`,
                 backgroundSize: "contain",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
@@ -128,10 +127,9 @@ function Passion({ want, information }: Props) {
           <div
             data-aos="fade-up"
             className="passion-thumbnail"
-            // style={{
-            //   backgroundImage: `url(${require(`${information.passion[2].img}`)})`,
-            //   backgroundSize: "contain",
-            // }}
+            style={{
+              backgroundImage: `url(${asset(information.passion[2].img)})`,
+            }}
           ></div>
         </>
       );

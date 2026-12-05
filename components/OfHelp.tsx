@@ -11,23 +11,13 @@ export default function OfHelp({ information }: Props) {
         <h2 data-aos="fade-left">i can help you with .</h2>
       </div>
       <div className="help-note-container">
-        <div data-aos="fade-up" className="help-note">
-          <span>{information.helpwith[0].count}</span>
-          <h3>{information.helpwith[0].heading}</h3>
-          <p>{information.helpwith[0].description}</p>
-        </div>
-
-        <div data-aos="fade-up" className="help-note">
-          <span>{information.helpwith[1].count}</span>
-          <h3>{information.helpwith[1].heading}</h3>
-          <p>{information.helpwith[1].description}</p>
-        </div>
-
-        <div data-aos="fade-up" className="help-note">
-          <span>{information.helpwith[2].count}</span>
-          <h3>{information.helpwith[2].heading}</h3>
-          <p>{information.helpwith[2].description}</p>
-        </div>
+        {information.helpwith.map((item) => (
+          <div key={item.count} data-aos="fade-up" className="help-note">
+            <span>{item.count}</span>
+            <h3>{item.heading}</h3>
+            <p>{item.description}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
